@@ -1,4 +1,4 @@
-# 我是 INRO。&#8288;<img src="./assets/IN09-H2.svg" width="19" height="20" alt="">
+# 我是 INRO。&#8288;<picture><img src="./assets/IN09-H2.svg" width="19" height="20" alt=""></picture>
 
 [English](./README.md)
 

@@ -1,4 +1,4 @@
-# I’m INRO.&nbsp;<img src="./assets/IN09-H2.svg" width="19" height="20" alt="">
+# I’m INRO.&nbsp;<picture><img src="./assets/IN09-H2.svg" width="19" height="20" alt=""></picture>
 
 [简体中文](./README.zh-CN.md)
 
