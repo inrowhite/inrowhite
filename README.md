@@ -30,7 +30,7 @@ I’m learning software engineering as I build DreamFlow. I design the features,
 
 ## Beyond code
 
-I’m the editor-in-chief of *INRO Journal*, an independent magazine. I write fiction, love photography and hip-hop, and recently started learning to arrange music.
+I’m the editor-in-chief of [*INRO Journal*](https://inro.page/), an independent magazine. I write fiction, love photography and hip-hop, and recently started learning to arrange music.
 
 I have two cats. As for the number of creative projects I have going at once, I haven’t quite worked up the courage to count them lately.
 
